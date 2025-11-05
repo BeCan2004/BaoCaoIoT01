@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Temperature & Humidity Tracker</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Temperature & Humidity Tracker</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Temperature</h3>
+          <p id="tempValue">-- °C</p>
+          <p id="tempStatus" class="status-text">--</p>
+        </div>
+        <div class="card">
+          <h3>Humidity</h3>
+          <p id="humValue">-- %</p>
+          <p id="humStatus" class="status-text">--</p>
+        </div>
+      </div>
+
+      <div class="last-update" id="lastUpdate">
+        Last Update:
+        <span class="date-part">--/--/----</span>
+        <span class="time-part">--:--:--</span>
+      </div>
+
+      <div class="charts-row">
+        <div class="chart-box">
+          <canvas id="combinedChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <script src="./scripts/chart.js"></script>
+  </body>
+</html>
